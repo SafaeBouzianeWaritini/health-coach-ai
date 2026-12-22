@@ -1,0 +1,16 @@
+{
+  "level": {
+    "accuracy": 0.877,
+    "f1_macro": 0.898,
+    "best_C": 1.0,
+    "n_train": 778,
+    "n_test": 195
+  },
+  "calories": {
+    "mae": 83.3,
+    "rmse": 102.4,
+    "r2": 0.874,
+    "n_train": 778,
+    "n_test": 195
+  }
+}

@@ -1,0 +1,23 @@
+name,role,kcal,protein,carbs,fat,diet,allergens,slots,max_g
+Blanc de poulet cuit,protein,165,31.0,0.0,3.6,omnivore,,main,250
+Thon au naturel (égoutté),protein,116,25.5,0.0,0.8,omnivore,fish,main,200
+Saumon cuit,protein,206,22.0,0.0,12.0,omnivore,fish,main,200
+Œufs durs,protein,155,13.0,1.1,11.0,vegetarian,egg,breakfast;main;snack,200
+Yaourt grec nature 0%,protein,59,10.2,3.6,0.4,vegetarian,lactose,breakfast;snack,300
+Lentilles cuites,protein,116,9.0,20.1,0.4,vegan,,main,300
+Pois chiches cuits,protein,164,8.9,27.4,2.6,vegan,,main,300
+Tofu ferme,protein,144,17.3,2.8,8.7,vegan,soy,main,250
+Riz blanc cuit,carb,130,2.7,28.2,0.3,vegan,,main,300
+Pâtes cuites,carb,158,5.8,30.9,0.9,vegan,gluten,main,300
+Quinoa cuit,carb,120,4.4,21.3,1.9,vegan,,main,300
+Patate douce cuite,carb,90,2.0,20.7,0.2,vegan,,main,350
+Pommes de terre bouillies,carb,87,1.9,20.1,0.1,vegan,,main,400
+Flocons d'avoine,carb,389,16.9,66.3,6.9,vegan,gluten,breakfast,100
+Pain complet,carb,252,12.5,42.7,3.5,vegan,gluten,breakfast;snack,120
+Banane,carb,89,1.1,22.8,0.3,vegan,,breakfast;snack,200
+Pomme,carb,52,0.3,13.8,0.2,vegan,,breakfast;snack,200
+Huile d'olive,fat,884,0.0,0.0,100.0,vegan,,main,25
+Avocat,fat,160,2.0,8.5,14.7,vegan,,main;breakfast;snack,120
+Amandes,fat,579,21.2,21.6,49.9,vegan,nuts,breakfast;snack,40
+Brocoli cuit,veg,35,2.4,7.2,0.4,vegan,,main,250
+Épinards cuits,veg,23,3.0,3.8,0.3,vegan,,main,250
